@@ -3,7 +3,7 @@ Welcome to the 2018-robot wiki!
 IR Calibration Data
 
 | Dist | IR 1  | IR 2 |
-----------------------
+| ------ | ------ | ------ |
 | Buffer | 150 | 140 |
 | 2 inch | 2350  | 2270 |
 | 3 inch | 2520  | 2520 |
