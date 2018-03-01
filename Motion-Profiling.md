@@ -19,4 +19,4 @@ Our `kP` for our `P` loop is referred to as `kT`, or `kTurn`. `frc254` is known 
 
 5. We add `turn` to `speedLeftMotor` and subtract `turn` from `speedLeftMotor`. If our `turn` is `8` because we need to turn `10deg` to the right, then increasing our left speed and decreasing our right speed by turn will accomplish that.
 
-6. We now have our `speedLeftMotorWithTurn` and `speedRightMotorWithTurn`. These are in inches per second. We now feed these to our talons in velocity mode. 
+6. We now have our `speedLeftMotorWithTurn` and `speedRightMotorWithTurn`. These are in inches per second. We now feed these to our talons in velocity mode. The talons accept velocity in pulses per 100 milliseconds. First, we divide our IPS by `10` to get inches per 100 ms (`ip100ms`). We divide `ip100ms` by the circumference of the wheel (`18.84`) to get rotations per 100ms, and then we multiply that by the number of pulses per rotation (`4096`), to finally get pulses per 100 milliseconds.
