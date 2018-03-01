@@ -34,8 +34,8 @@ We assume that the encoders are giving us proper values. Do the following when i
 ## Gyro
 We assume that the Yaw given by the IMU is positive when the robot turns to the right, and negative when the robot turns to the left. This is why we have `getCheesyYaw()` in `DriveTrain` that returns the negative of `getYaw`(). When in doubt, do the following:
 
-- Turn the robot 90 degrees clockwise. Is the yaw `90`? Is the cheesy yaw `-90`?
-- Turn the robot 45 degrees counterclockwise (from start). Is the yaw `-45`? Is the cheesy yaw `45`?
+- Turn the robot 90 degrees clockwise. Is the yaw `90`?
+- Turn the robot 45 degrees counterclockwise (from start). Is the yaw `-45`?
 
 # PID Loops
 
