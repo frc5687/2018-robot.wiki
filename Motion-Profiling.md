@@ -11,4 +11,10 @@ When we generate a path, we create a class that inherits `DynamicPathCommand`. T
 1. Get traveled distance for the left and right sides of the `DriveTrain`.
 2. Get our velocity in inches for second for the left and right sides.
 3. Feed each `TrajectoryFollower.calculate()` (one per side) its respective distance traveled and the velocity in inches per second for that side. In return, we get the desired velocity for that side, which we will call `speedLeftMotor` or `speedRightMotor`. Each `TrajectoryFollower` knows its half of the trajectory (segments for the left or right side), so it returns the feed forward (what we pre-generated with `outlier-path`) velocity plus any adjustments to the velocity that must be made in order to keep up with our desired position with the help of a PID loop.
-4. Run a `P` loop with our observed heading, which we get with `DriveTrain.getCheesyYaw()`, which ranges from `-180` to `180`. If the robot is heading to the left, it will have a positive value, and if the robot is veering to the right, it will have a negative value. `DriveTrain.getCheesyYaw()` essentially returns `DriveTrain.getYaw()` * `-1`, because the IMU regards veering to the right as positive and veering to the left as negative. 
+4. 
+
+Run a `P` loop with our `observedHeading`, which we get with `DriveTrain.getCheesyYaw()`, which ranges from `-180` to `180`. If the robot is heading to the left, it will have a positive value, and if the robot is veering to the right, it will have a negative value. `DriveTrain.getCheesyYaw()` essentially returns `DriveTrain.getYaw()` * `-1`, because the IMU regards veering to the right as positive and veering to the left as negative.
+
+We then get our `goalHeading` from the current segment. Then we calculate our `angleDiff` with `goalHeading - observedHeading`. If our goal is to be at `-30deg` and we are currently at `-20deg`, then our `angleDiff` will be `-10deg`.
+
+Our `kP` for our `P` loop is referred to as `kT`, or `kTurn`. `frc254` is known for using `0.8`, as most teams run with that, but some adjustments may have to be made. Our `P` loop is just the `angleDiff` * `kT`, so if we were to use a `kT` of `0.8`, and our `angleDiff` was `-10deg`, then our `P` loop would return `-8`.
