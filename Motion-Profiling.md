@@ -11,7 +11,7 @@ We generate a path with `outlier-path`. We tend to use `26` for the Wheelbase Wi
 When we generate a path, we create a class that inherits `DynamicPathCommand`. This class loads the path from an overridden method in the child class. When `DynamicPathCommand` initializes, it creates the Thread to run `processSegment()` at `100Hz`. What happens in `processSegment()` is essentially:
 
 1. Get traveled distance for the left and right sides of the `DriveTrain`.
-2. Get our velocity in inches for second for the left and right sides.
+2. Get our velocity in inches per second for the left and right sides.
 3. Feed each `TrajectoryFollower.calculate()` (one per side) its respective distance traveled and the velocity in inches per second for that side. In return, we get the desired velocity for that side, which we will call `speedLeftMotor` or `speedRightMotor`. Each `TrajectoryFollower` knows its half of the trajectory (segments for the left or right side), so it returns the feed forward (what we pre-generated with `outlier-path`) velocity plus any adjustments to the velocity that must be made in order to keep up with our desired position with the help of a PID loop.
 4. Run a `P` loop with our `observedHeading`, which we get with `DriveTrain.getCheesyYaw()`, which ranges from `-180` to `180`. If the robot is heading to the left, it will have a positive value, and if the robot is veering to the right, it will have a negative value. `DriveTrain.getCheesyYaw()` essentially returns `DriveTrain.getYaw()` * `-1`, because the IMU regards veering to the right as positive and veering to the left as negative.
 
