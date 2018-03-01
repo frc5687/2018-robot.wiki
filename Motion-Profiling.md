@@ -49,6 +49,14 @@ There are five PID loops running on the drive train
 
 # Tuning
 
-## Talons
+## Position Loops
 
-The talons run a `IDF` loop at `1KHz` for the velocity you want them to go at. Start by generating a trajectory that stops just after the auto line, and start by tuning `F` until you stop right after the line.
+For now, set the talon's `F` to `0.28`. Graph the position for each side of the drive train, and adjust the `PDVA` values until we don't overshoot. Make sure to not auto-end `DynamicPathCommand`
+
+## Talon Loops
+
+The talons run an `IDF` loop at `1KHz` for the velocity you want them to go at. Start by generating a trajectory that stops just after the auto line, and start by tuning `F` until you stop right after the line.
+
+## Arcs
+
+Map out a left or right arc, and adjust `kT` until you, well, turn accurately.
