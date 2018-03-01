@@ -10,5 +10,5 @@ When we generate a path, we create a class that inherits `DynamicPathCommand`. T
 
 1. Get traveled distance for the left and right sides of the `DriveTrain`.
 2. Get our velocity in inches for second for the left and right sides.
-3. Feed each `TrajectoryFollower.calculate()` (one per side) its respective distance traveled and the velocity in inches per second for that side. In return, we get the desired velocity for that side, which we will call `speedLeftMotor` or `speedRightMotor`.
-4. Get
+3. Feed each `TrajectoryFollower.calculate()` (one per side) its respective distance traveled and the velocity in inches per second for that side. In return, we get the desired velocity for that side, which we will call `speedLeftMotor` or `speedRightMotor`. Each `TrajectoryFollower` knows its half of the trajectory (segments for the left or right side), so it returns the feed forward (what we pre-generated with `outlier-path`) velocity plus any adjustments to the velocity that must be made in order to keep up with our desired position with the help of a PID loop.
+4. Run a `P` loop with our observed heading, which we get with `DriveTrain.getCheesyYaw()`, which ranges from `-180` to `180`. If the robot is heading to the left, it will have a positive value, and if the robot is veering to the right, it will have a negative value. `DriveTrain.getCheesyYaw()` essentially returns `DriveTrain.getYaw()` * `-1`, because the IMU regards veering to the right as positive and veering to the left as negative. 
