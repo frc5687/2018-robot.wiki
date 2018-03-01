@@ -2,6 +2,6 @@ A trajectory is a set of segments that are run in order to get from point A to B
 
 Some teams process their trajectories at `50Hz` by having it run in their Command's periodic, as we used to do. Some teams use wpilib's `Notifier` class, to run their `Runnable` at their `dt`. We've had trouble using `Notifier`, so we are creating our own thread that runs our `Runnable`, at `100Hz`, meaning out `dt` is `0.01`.
 
-`frc862` forked and updated `frc254`'s cheesy-path, and named it `light-path`.
+Trajectories require waypoints in order to generate segments. You can enter numbers like most teams using Jaci's Pathfinder do, or you can use a visual tool. `frc254` had a tool to generate waypoints to import into their TrajectoryLib, and `frc862` forked and updated `frc254`'s cheesy-path, and named it `light-path`. They also ported TrajectoryLib to generate the segments in the tool itself. We went ahead and forked `frc862`'s `light-path` into [our `waypoint-gen` repository](https://github.com/frc5687/waypoint-gen). From now on we will refer to our fork as `outlier-path`. 
 
-We generate a path with https://github.com/frc5687/waypoint-gen/tree/master/light-path. We tent to use `26` for the Wheelbase Width (actually called track) and use `0.01` for the `dt`, which is time between segments.
+We generate a path with ou. We tent to use `26` for the Wheelbase Width (actually called track) and use `0.01` for the `dt`, which is time between segments.
