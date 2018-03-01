@@ -20,3 +20,5 @@ We then get our `goalHeading` from the current segment. Then we calculate our `a
 Our `kP` for our `P` loop is referred to as `kT`, or `kTurn`. `frc254` is known for using `0.8`, as most teams run with that, but some adjustments may have to be made. Our `P` loop is just the `angleDiff` * `kT`, so if we were to use a `kT` of `0.8`, and our `angleDiff` was `-10deg`, then our `P` loop would return `-8`. What our `P` loop returns is referred to as our `turn`. Our `turn` will be added to the left speed and subtracted from the right speed. This means that if our `angleDiff` is `-10deg`, then we need to turn to the left, which means our turn should be positive so we increase our left speed and decrease our right speed. So we multiply `turn` by `-1` before returning it from `calculateTurn()`.
 
 5. We add `turn` to `speedLeftMotor` and subtract `turn` from `speedLeftMotor`. If our `turn` is `8` because we need to turn `10deg` to the right, then increasing our left speed and decreasing our right speed by turn will accomplish that.
+
+6. We now have our `speedLeftMotorWithTurn` and `speedRightMotorWithTurn`. These are in inches per second.
