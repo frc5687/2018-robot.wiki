@@ -36,3 +36,19 @@ We assume that the Yaw given by the IMU is positive when the robot turns to the 
 
 - Turn the robot 90 degrees clockwise. Is the yaw `90`? Is the cheesy yaw `-90`?
 - Turn the robot 45 degrees counterclockwise (from start). Is the yaw `-45`? Is the cheesy yaw `45`?
+
+# PID Loops
+
+There are five PID loops running on the drive train
+
+- An `IDF` loop running at 1KHz on the left master talon for maintaining desired velocity.
+- An `IDF` loop running at 1KHz on the right master talon for maintaining desired velocity.
+- A `P` loop running at `100Hz` in `DynamicPathCommand` that modifies the `TrajectoryFollower` emitted velocities for turn correction.
+- A `PDVA` loop running at `100Hz` in `TrajectoryFollower` for the left side of the drive train, that maintains our desired position.
+- A `PDVA` loop running at `100Hz` in `TrajectoryFollower` for the right side of the drive train, that maintains our desired position.
+
+# Tuning
+
+## Talons
+
+The talons run a `IDF` loop at `1KHz` for the velocity you want them to go at. Start by generating a trajectory that stops just after the auto line, and start by tuning `F` until you stop right after the line.
