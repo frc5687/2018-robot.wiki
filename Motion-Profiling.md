@@ -19,4 +19,4 @@ Our `kP` for our `P` loop is referred to as `kT`, or `kTurn`. `frc254` is known 
 
 5. We add `turn` to `speedLeftMotor` and subtract `turn` from `speedLeftMotor`. If our `turn` is `8` because we need to turn `10deg` to the right, then increasing our left speed and decreasing our right speed by turn will accomplish that.
 
-6. We now have our `speedLeftMotorWithTurn` and `speedRightMotorWithTurn`. These are in inches per second.
+6. We now have our `speedLeftMotorWithTurn` and `speedRightMotorWithTurn`. These are in inches per second. We now feed these to our talons in velocity mode. 
