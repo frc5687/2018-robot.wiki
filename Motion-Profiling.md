@@ -8,4 +8,7 @@ We generate a path with `outlier-path`. We tend to use `26` for the Wheelbase Wi
 
 When we generate a path, we create a class that inherits `DynamicPathCommand`. This class loads the path from an overridden method in the child class. When `DynamicPathCommand` initializes, it creates the Thread to run `processSegment()` at `100Hz`. What happens in `processSegment()` is essentially:
 
-- 
+1. Get traveled distance for the left and right sides of the `DriveTrain`.
+2. Get our velocity in inches for second for the left and right sides.
+3. Feed each `TrajectoryFollower.calculate()` (one per side) its respective distance traveled and the velocity in inches per second for that side. In return, we get the desired velocity for that side, which we will call `speedLeftMotor` or `speedRightMotor`.
+4. Get
