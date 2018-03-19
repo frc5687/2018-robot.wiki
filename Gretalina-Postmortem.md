@@ -52,8 +52,8 @@ Miraculously Gretalina did not make an appearance during a match.
 <tr>
 <td><a href="https://www.thebluealliance.com/match/2018ctsct_qm17">Q17</a></td>
 <td><a href="https://www.twitch.tv/videos/239730653?t=04h30m35s">twitch</a></td>
-<td>N/A</td>
-<td>No</td>
+<td>Yes</td>
+<td>Most Likely</td>
 </tr>
 </table>
 
