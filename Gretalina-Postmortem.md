@@ -10,4 +10,4 @@
 ## Granite State
 Miraculously Gretalina did not make an appearance during a match.
 ## Southern Connecticut
-- [Q17](https://www.thebluealliance.com/match/2018ctsct_qm17) might also be remembered as the match where we start autonomous without a cube. Gretalina triggered during the AutoAlign before ejecting into the left side of the switch. Gretalina was "fortunate" in the sense that it did not cost us the RP, as we wouldn't have gotten it anyway (no cube!), but the same could be said about the lack of a cube (in that it did not cost us the RP, as Gretalina appeared!)
+- [Q17](https://www.thebluealliance.com/match/2018ctsct_qm17) [watch](https://www.twitch.tv/videos/239730653?t=04h30m35s) might also be remembered as the match where we start autonomous without a cube. Gretalina triggered during the AutoAlign before ejecting into the left side of the switch. Gretalina was "fortunate" in the sense that it did not cost us the RP, as we wouldn't have gotten it anyway (no cube!), but the same could be said about the lack of a cube (in that it did not cost us the RP, as Gretalina made an appearance!)
