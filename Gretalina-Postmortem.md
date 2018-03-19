@@ -50,6 +50,12 @@ Miraculously Gretalina did not make an appearance during a match.
 <th>Lost us the match</th>
 </tr>
 <tr>
+<td><a href="https://www.thebluealliance.com/match/2018ctsct_qm3">Q3</a></td>
+<td><a href="https://www.twitch.tv/videos/239730653?t=01h27m28s">twitch</a></td>
+<td>No (3rd robot not on field)</td>
+<td>No</td>
+</tr>
+<tr>
 <td><a href="https://www.thebluealliance.com/match/2018ctsct_qm17">Q17</a></td>
 <td><a href="https://www.twitch.tv/videos/239730653?t=04h30m35s">twitch</a></td>
 <td>Yes</td>
