@@ -1,0 +1,1 @@
+- Investigate issue with setpoints that only happens on Greta, where pressing a setpoint button moves the carriage to x, then pressing it again moves it to y, and then pressing it again moves it to x and so on.
